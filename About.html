@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="shortcut icon"
+        href="https://upload.wikimedia.org/wikipedia/commons/9/9a/Visual_Studio_Code_1.35_icon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <style>
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+        }
+
+        a {
+            color: #3fa9f5;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        a:hover {
+            color: #7ecbff;
+        }
+
+        h1,
+        h2 {
+            color: #3fa9f5;
+            transition: color 0.3s;
+        }
+
+        h1:hover,
+        h2:hover {
+            color: #7ecbff;
+        }
+
+        h1 {
+            font-size: 2.2em;
+            margin-bottom: 0.5em;
+        }
+
+        h2 {
+            font-size: 1.5em;
+            margin-top: 1.2em;
+            margin-bottom: 0.5em;
+        }
+
+        .underlined {
+            border-bottom: 2px solid #3fa9f5;
+            padding-bottom: 4px;
+        }
+
+        p {
+            text-align: justify;
+            margin-bottom: 1em;
+            color: #e6e6e6;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        img {
+            max-width: 120px;
+            display: block;
+            margin: 10px 0;
+            transition: transform 0.3s;
+        }
+
+        img:hover {
+            transform: scale(1.1);
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .content {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .box {
+            border: 2px solid #3fa9f5;
+            padding: 20px;
+            background-color: #0d0d0d;
+            border-radius: 20px;
+            transition: transform 0.3s, background-color 0.3s, box-shadow 0.3s, border-color 0.3s;
+            max-width: 320px;
+            box-sizing: border-box;
+            align-self: flex-start;
+        }
+
+        .box:hover {
+            transform: translateY(-5px);
+            background-color: #1a1a1a;
+            border-color: #7ecbff;
+            box-shadow: 0 0 20px #3fa9f5, 0 0 40px #7ecbff;
+        }
+
+        span {
+            color: #9ecbff;
+            font-size: 0.9em;
+        }
+
+        .arrow-list {
+            list-style-type: "➔ ";
+            padding-left: 20px;
+        }
+
+        .toggle-button {
+            color: #3fa9f5;
+            cursor: pointer;
+            user-select: none;
+        }
+
+        .toggle-button:hover {
+            color: #7ecbff;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        #languages {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        ul li {
+            margin-bottom: 8px;
+        }
+
+        .box ul li {
+            margin-bottom: 6px;
+        }
+
+        .box h2 {
+            margin-top: 0;
+            border: none;
+        }
+
+        @media screen and (max-width: 900px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .box {
+                width: 100%;
+            }
+        }
+    </style>
+    <script>
+        function toggleLanguages() {
+            const langList = document.getElementById('languages');
+            const button = document.getElementById('toggleButton');
+            if (langList.classList.contains('hidden')) {
+                langList.classList.remove('hidden');
+                button.textContent = '[Hide]';
+            } else {
+                langList.classList.add('hidden');
+                button.textContent = '[Show]';
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <div class="container">
+        <div class="content">
+            <h1>Visual Studio Code</h1>
+            <p>
+                Visual Studio Code (commonly referred to as VS Code) is an
+                <a href="https://en.wikipedia.org/wiki/Integrated_development_environment" target="_blank">integrated
+                    development environment</a>
+                developed by
+                <a href="https://en.wikipedia.org/wiki/Microsoft" target="_blank">Microsoft</a> for
+                <a href="https://en.wikipedia.org/wiki/Microsoft_Windows" target="_blank">Windows</a>,
+                <a href="https://en.wikipedia.org/wiki/Linux" target="_blank">Linux</a>,
+                <a href="https://en.wikipedia.org/wiki/MacOS" target="_blank">macOS</a> and
+                <a href="https://en.wikipedia.org/wiki/Web_browser" target="_blank">web browsers</a>. Features include
+                support for
+                <a href="https://en.wikipedia.org/wiki/Debugging" target="_blank">debugging</a>,
+                <a href="https://en.wikipedia.org/wiki/Syntax_highlighting" target="_blank">syntax highlighting</a>,
+                <a href="https://en.wikipedia.org/wiki/Intelligent_code_completion" target="_blank">intelligent code
+                    completion</a>,
+                <a href="https://en.wikipedia.org/wiki/Snippet_(programming)" target="_blank">snippets</a>,
+                <a href="https://en.wikipedia.org/wiki/Code_refactoring" target="_blank">code refactoring</a>, and
+                embedded
+                <a href="https://en.wikipedia.org/wiki/Version_control" target="_blank">version control</a> with
+                <a href="https://en.wikipedia.org/wiki/Git" target="_blank">Git</a>. Users can customize themes,
+                keyboard shortcuts, and install
+                <a href="https://en.wikipedia.org/wiki/Visual_Studio_Code#Extensions" target="_blank">extensions</a>
+                to enhance functionality or extend support for other languages.
+            </p>
+            <p>
+                Visual Studio Code is
+                <a href="https://en.wikipedia.org/wiki/Proprietary_software" target="_blank">proprietary software</a>
+                released under the "Microsoft Software License", but based on the
+                <a href="https://en.wikipedia.org/wiki/MIT_License" target="_blank">MIT licensed</a> program "Visual
+                Studio Code - Open Source" (Code - OSS), also created by
+                <a href="https://en.wikipedia.org/wiki/Microsoft" target="_blank">Microsoft</a> and available on
+                <a href="https://en.wikipedia.org/wiki/GitHub" target="_blank">GitHub</a>.
+            </p>
+            <p>
+                In the 2025
+                <a href="https://en.wikipedia.org/wiki/Stack_Overflow_survey" target="_blank">Stack Overflow</a>
+                Developer Survey, 75.9% of over 49,000 respondents reported using Visual Studio Code, more than twice the
+                percentage of users of its nearest alternative,
+                <a href="https://en.wikipedia.org/wiki/Visual_Studio" target="_blank">Visual Studio</a>.
+            </p>
+
+            <h2 class="underlined">History</h2>
+            <p>
+                Visual Studio Code was announced on April 29, 2015, by
+                <a href="https://en.wikipedia.org/wiki/Microsoft" target="_blank">Microsoft</a> at the 2015
+                <a href="https://en.wikipedia.org/wiki/Build_(developer_conference)" target="_blank">Build</a>
+                conference, with a preview released shortly afterward.
+            </p>
+            <p>
+                On November 18, 2015, the "Visual Studio Code - Open Source" project (Code - OSS), the foundation for VS
+                Code, was released under the
+                <a href="https://en.wikipedia.org/wiki/MIT_License" target="_blank">MIT License</a> and made available on
+                <a href="https://en.wikipedia.org/wiki/GitHub" target="_blank">GitHub</a>.
+            </p>
+            <p>
+                Extension support was added, and on April 14, 2016, Visual Studio Code graduated from the public preview
+                stage to be officially
+                <a href="https://en.wikipedia.org/wiki/Software_release_life_cycle#Released_to_web" target="_blank">released
+                    to the web</a>.
+            </p>
+
+            <h2 class="underlined">Reception</h2>
+            <p>
+                In the 2016 Stack Overflow Developer Survey, Visual Studio Code ranked 13th among popular development
+                tools (7% usage). By 2018, it became #1 with 35% of respondents, retaining its top position with usage
+                reaching 75.9% in 2025. The 2020 survey did not cover integrated development environments.
+            </p>
+
+            <h2 class="underlined">See Also</h2>
+            <ul>
+                <li><a href="https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments">Comparison of IDEs</a></li>
+                <li><a href="https://en.wikipedia.org/wiki/Comparison_of_text_editors">Comparison of text editors</a></li>
+                <li><a href="https://en.wikipedia.org/wiki/GitHub_Copilot">GitHub Copilot</a></li>
+                <li><a href="https://en.wikipedia.org/wiki/GitHub_Codespaces">GitHub Codespaces</a></li>
+                <li><a href="https://en.wikipedia.org/wiki/Visual_Studio">Visual Studio</a></li>
+                <li><a href="https://en.wikipedia.org/wiki/Eclipse_Theia">Eclipse Theia</a></li>
+            </ul>
+        </div>
+
+        <div class="box" id="box">
+            <div>
+                <h2>Visual Studio Code</h2>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Visual_Studio_Code_1.35_icon.svg"
+                    alt="VS Code">
+                <span>Logo used since May 2019</span>
+            </div>
+            <ul>
+                <li>Original author: <a href="https://en.wikipedia.org/wiki/Erich_Gamma">Erich Gamma</a></li>
+                <li>Developer: <a href="https://en.wikipedia.org/wiki/Microsoft">Microsoft</a></li>
+                <li>Repository: <a href="https://github.com/microsoft/vscode">github.com/microsoft/vscode</a></li>
+                <li>Written in: JavaScript, TypeScript, HTML, CSS</li>
+                <li>Operating System: Windows, macOS, Linux</li>
+                <li>Size:
+                    <ul class="arrow-list">
+                        <li>Windows: 104-110 MB</li>
+                        <li>Linux: 108-145 MB</li>
+                        <li>macOS: 147-247 MB</li>
+                    </ul>
+                </li>
+                <li>Available in: 15 languages <span id="toggleButton" class="toggle-button"
+                        onclick="toggleLanguages()">[Show]</span>
+                    <ul id="languages" class="hidden">
+                        <li>English (US), Simplified Chinese, Traditional Chinese, French, German, Italian, Portuguese (Brazil), Japanese, Korean, Russian, Spanish, Hungarian, Turkish, Polish, Czech</li>
+                    </ul>
+                </li>
+                <li>Type: <a href="https://en.wikipedia.org/wiki/Integrated_development_environment">IDE</a></li>
+                <li>Website: <a href="About.html">code.visualstudio.com</a></li>
+            </ul>
+        </div>
+    </div>
+</body>
+
+</html>

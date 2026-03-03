@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="shortcut icon"
+        href="https://upload.wikimedia.org/wikipedia/commons/9/9a/Visual_Studio_Code_1.35_icon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API</title>
+    <style>
+        body {
+            background-color: #000;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        a {
+            color: #1E90FF;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #63B3ED;
+            text-decoration: none;
+        }
+
+        h1 {
+            color: #1E90FF;
+            font-size: 2.2em;
+            margin-bottom: 0.5em;
+        }
+
+        h3 {
+            color: #ffffff;
+            font-size: 1.5em;
+            margin-top: 1.5em;
+            margin-bottom: 0.5em;
+        }
+
+        ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+
+        div.section {
+            padding: 20px;
+            max-width: 900px;
+            margin: 20px auto;
+            border-radius: 12px;
+            background-color: #111;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+            transition: all 0.3s ease;
+        }
+
+        div.section:hover {
+            background-color: #1a1a1a;
+            transform: translateY(-5px);
+            box-shadow: 0 0 20px 5px rgba(30, 144, 255, 0.3), 0 8px 20px rgba(0, 0, 0, 0.7);
+        }
+
+        p,
+        span,
+        li {
+            font-size: 1em;
+        }
+
+        span {
+            display: block;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="section">
+        <h1>What is API ?</h1>
+        <p>
+            An <a href="https://en.wikipedia.org/wiki/API">API</a> stands for Application Programming Interface. In
+            simple terms, it is a set of rules and tools that
+            allows different software applications to communicate with each other. Think of it as a messenger that takes
+            requests from one program, tells another program what you want, and then returns the response back.
+        </p>
+        <h3>Here is a breakdown:</h3>
+        <ul>
+            <li>
+                <b>Purpose</b> : APIs allow software to interact without needing to know the internal workings of each
+                other.
+            </li>
+            <li>
+                <b>How it works</b> :
+                <ol>
+                    <li>
+                        You send a request to the API.
+                    </li>
+                    <li>
+                        The API processes the request.
+                    </li>
+                    <li>
+                        The API sends back a response (often data in formats like <a
+                            href="https://en.wikipedia.org/wiki/JSON">JSON</a> or <a
+                            href="https://en.wikipedia.org/wiki/XML">XML</a>).
+                    </li>
+                </ol>
+            </li>
+            <li>
+                <b>Examples</b> :
+                <ol>
+                    <li>
+                        When you log in to a website using Google or Facebook, an API is used to verify your credentials.
+                    </li>
+                    <li>
+                        Weather apps use APIs to get weather data from services like OpenWeatherMap.
+                    </li>
+                    <li>
+                        Payment gateways like Stripe or PayPal provide APIs to integrate payments into apps.
+                    </li>
+                </ol>
+            </li>
+            <li>
+                <b>Analogy</b> :
+                <ol>
+                    <li>
+                        You (the client) tell the waiter (API) what you want.
+                    </li>
+                    <li>
+                        The waiter communicates with the kitchen (the server/system).
+                    </li>
+                    <li>
+                        The kitchen prepares your order and the waiter brings it back to you.
+                    </li>
+                </ol>
+            </li>
+        </ul>
+    </div>
+    <div class="section">
+        <h1>Extension API</h1>
+        <p>
+            Visual Studio Code is built with extensibility in mind. From the UI to the editing experience, almost every
+            part of VS Code can be customized and enhanced through the Extension API. In fact, many core features of VS
+            Code
+            are built as <a href="https://github.com/microsoft/vscode/tree/main/extensions">extensions</a> and use the
+            same Extension API.
+        </p>
+        <h3>This documentation describes:</h3>
+        <ul>
+            <li>How to build, run, debug, test, and publish an extension</li>
+            <li>How to take advantage of VS Code's rich Extension API</li>
+            <li>Where to find guides and code samples to help get you started</li>
+        </ul>
+        <span>
+            Code samples are available at <a
+                href="https://github.com/microsoft/vscode-extension-samples">Microsoft/vscode-extension-samples</a>.
+        </span>
+        <span>
+            If you are looking for published extensions, head to the <a
+                href="https://marketplace.visualstudio.com/vscode">VS Code Extension Marketplace</a>.
+        </span>
+    </div>
+
+    <div class="section">
+        <h1>What can extensions do?</h1>
+        <h3>Here are some examples of what you can achieve with the Extension API:</h3>
+        <ul>
+            <li>Change the look of VS Code with a color or file icon theme.</li>
+            <li>Add custom components & views in the <a href="https://en.wikipedia.org/wiki/User_interface">UI</a>.</li>
+            <li>Create a Webview to display a custom webpage built with HTML/CSS/JS.</li>
+            <li>Support a new programming language.</li>
+            <li>Support debugging a specific runtime.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h1>How to build extensions?</h1>
+        <h3>
+            Building a good extension can take a lot of time and effort. Here is what each section of the API docs can
+            help you with:
+        </h3>
+        <ul>
+            <li>
+                Get Started teaches fundamental concepts for building extensions with the <a
+                    href="https://github.com/microsoft/vscode-extension-samples/tree/main/helloworld-sample">Hello
+                    World</a> sample.
+            </li>
+            <li>
+                Extension Capabilities dissects VS Code's vast API into smaller categories and points you to more
+                detailed topics.
+            </li>
+            <li>
+                Extension Guides includes guides and code samples that explain specific usages of VS Code Extension API.
+            </li>
+            <li>
+                UX Guidelines showcases best practices for providing a great user experience in an extension.
+            </li>
+            <li>
+                Language Extensions illustrates how to add support for a programming language with guides and code
+                samples.
+            </li>
+            <li>
+                Testing and Publishing includes in-depth guides on various extension development topics, such as testing
+                and publishing extensions.
+            </li>
+            <li>
+                Advanced Topics explains advanced concepts such as Extension Host, Supporting Remote Development and
+                GitHub Codespaces, and Proposed API.
+            </li>
+            <li>
+                References contains exhaustive references for the VS Code API, Contribution Points, and many other
+                topics.
+            </li>
+        </ul>
+    </div>
+</body>
+
+</html>

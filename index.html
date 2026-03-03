@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="shortcut icon"
+        href="https://upload.wikimedia.org/wikipedia/commons/9/9a/Visual_Studio_Code_1.35_icon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VS Code (By Mayukh)</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+    <style>
+        #tsparticles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #0d1117;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        @keyframes neonGradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        header, footer {
+            background: linear-gradient(270deg, #010409, #0d1117, #010409);
+            background-size: 300% 300%;
+            animation: neonGradient 15s ease infinite;
+            box-shadow: 0 0 20px rgba(31, 111, 235, 0.7);
+        }
+
+        header {
+            padding: 15px 50px;
+            display: flex;
+            align-items: center;
+            gap: 45px;
+            flex-wrap: wrap;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            white-space: nowrap;
+        }
+
+        header img {
+            width: 40px;
+            height: 40px;
+        }
+
+        .brand span {
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            background: linear-gradient(90deg, #58a6ff, #00ffe0, #58a6ff);
+            background-size: 200% 200%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: neonGradient 6s ease infinite;
+            text-shadow: 0 0 12px rgba(88, 166, 255, 0.6);
+        }
+
+        nav a {
+            color: #58a6ff;
+            text-decoration: none;
+            margin-right: 20px;
+            font-weight: 500;
+            transition: color 0.3s, text-shadow 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffffff;
+            text-shadow: 0 0 12px rgba(88, 166, 255, 0.9);
+        }
+
+        h1, h2, h3 {
+            text-align: center;
+            color: #58a6ff;
+        }
+
+        p {
+            color: #e6edf3;
+            line-height: 1.6;
+        }
+
+        img {
+            max-width: 100%;
+        }
+
+        .section img {
+            border-radius: 20px;
+            box-shadow: 0 0 15px rgba(88, 166, 255, 0.4);
+            margin-top: 15px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .section img:hover {
+            transform: scale(1.03);
+            box-shadow: 0 0 25px rgba(88, 166, 255, 0.6);
+        }
+
+        .section {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .columns, .extra-container {
+            display: flex;
+            gap: 25px;
+            padding: 50px;
+        }
+
+        .column, .extra {
+            background-color: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 14px;
+            padding: 30px;
+            flex: 1;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .column:hover, .extra:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 0 25px rgba(88, 166, 255, 0.3);
+        }
+
+        .languages {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 24px;
+            margin-top: 40px;
+        }
+
+        .language {
+            background: linear-gradient(145deg, #161b22, #0d1117);
+            border-radius: 18px;
+            padding: 26px 15px;
+            text-align: center;
+            border: 1px solid rgba(88, 166, 255, 0.2);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-decoration: none;
+            transition: 
+                transform 0.35s ease,
+                box-shadow 0.35s ease,
+                border-color 0.35s ease;
+        }
+
+        .language i {
+            font-size: 46px;
+            margin-bottom: 12px;
+        }
+
+        .language span {
+            font-size: 15px;
+            font-weight: 500;
+            color: #e6edf3;
+        }
+
+        .language:hover {
+            transform: translateY(-10px) scale(1.06);
+            border-color: #58a6ff;
+            box-shadow:
+                0 0 0 2px rgba(88, 166, 255, 0.7),
+                0 0 25px rgba(88, 166, 255, 0.6);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px 50px;
+            color: #8b949e;
+            box-shadow: 0 0 15px rgba(31, 111, 235, 0.6);
+        }
+
+        @media (max-width: 1000px) {
+            header {
+                padding: 15px;
+            }
+
+            nav {
+                width: 100%;
+                margin-top: 8px;
+            }
+
+            .columns, .extra-container {
+                flex-direction: column;
+                padding: 20px;
+            }
+
+            .languages {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="tsparticles"></div>
+
+    <header>
+        <div class="brand">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Visual_Studio_Code_1.35_icon.svg" alt="VS Code">
+            <span>VS Code</span>
+        </div>
+        <nav>
+            <a href="About.html">About</a>
+            <a href="API.html">API</a>
+            <a href="Download.html">Download</a>
+            <a href="License.html">License</a>
+        </nav>
+    </header>
+
+    <div class="section">
+        <h1>The open source AI code editor</h1>
+        <img src="Front.png" alt="VS Code Front">
+    </div>
+
+    <div class="extra-container">
+        <div class="extra">
+            <h2>Agent mode</h2>
+            <p>
+                Tackle complex, multi-step tasks. Agent mode reads your codebase, suggests edits across files, runs terminal
+                commands, and responds to compile or test failures — all in a loop until the job is done. Further refine
+                agent mode to fit your team's workflows with VS Code extensions and Model Context Protocol (MCP) servers.
+            </p>
+            <img src="Extra1.png" alt="Agent Mode">
+        </div>
+        <div class="extra">
+            <h2>Next edit suggestions</h2>
+            <p>
+                VS Code predicts your next move as you code. Use the Tab key to accept AI-powered suggestions right in your
+                editor. It intelligently recommends what to change — and where — based on the edits you're already making.
+            </p>
+            <img src="Extra2.png" alt="Next Edit Suggestions">
+        </div>
+    </div>
+
+    <div class="columns">
+        <div class="column">
+            <h3>Any model for any team</h3>
+            <p>Choose from multiple models or bring your own API key.</p>
+            <img src="Column1.png" alt="Feature 1">
+        </div>
+        <div class="column">
+            <h3>An expert on your codebase</h3>
+            <p>Your codebase is indexed for fast, contextual interactions.</p>
+            <img src="Column2.png" alt="Feature 2">
+        </div>
+        <div class="column">
+            <h3>AI that works the way your team does</h3>
+            <p>Custom agents and workflows tailored to your tools.</p>
+            <img src="Column3.png" alt="Feature 3">
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Code in any language</h2>
+        <div class="languages">
+            <a class="language" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
+                <i class="devicon-javascript-plain colored"></i><span>JavaScript</span>
+            </a>
+            <a class="language" href="https://www.typescriptlang.org/" target="_blank">
+                <i class="devicon-typescript-plain colored"></i><span>TypeScript</span>
+            </a>
+            <a class="language" href="https://www.java.com/en/" target="_blank">
+                <i class="devicon-java-plain colored"></i><span>Java</span>
+            </a>
+            <a class="language" href="https://en.cppreference.com/w/" target="_blank">
+                <i class="devicon-c-plain colored"></i><span>C</span>
+            </a>
+            <a class="language" href="https://isocpp.org/" target="_blank">
+                <i class="devicon-cplusplus-plain colored"></i><span>C++</span>
+            </a>
+            <a class="language" href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank">
+                <i class="devicon-csharp-plain colored"></i><span>C#</span>
+            </a>
+            <a class="language" href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
+                <i class="devicon-html5-plain colored"></i><span>HTML</span>
+            </a>
+            <a class="language" href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
+                <i class="devicon-css3-plain colored"></i><span>CSS</span>
+            </a>
+            <a class="language" href="https://www.python.org/" target="_blank">
+                <i class="devicon-python-plain colored"></i><span>Python</span>
+            </a>
+            <a class="language" href="https://learn.microsoft.com/en-us/powershell/" target="_blank">
+                <i class="devicon-powershell-plain colored"></i><span>PowerShell</span>
+            </a>
+            <a class="language" href="https://www.php.net/" target="_blank">
+                <i class="devicon-php-plain colored"></i><span>PHP</span>
+            </a>
+            <a class="language" href="https://www.json.org/json-en.html" target="_blank">
+                <i class="devicon-json-plain colored"></i><span>JSON</span>
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        VS Code © All rights reserved
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+    <script>
+        const particleCount = window.innerWidth > 1200 ? 160 : 80;
+        const fpsLimit = window.innerWidth > 1200 ? 60 : 45;
+
+        tsParticles.load("tsparticles", {
+            background: { color: { value: "#0d1117" } },
+            fpsLimit: fpsLimit,
+            particles: {
+                number: { value: particleCount, density: { enable: true, value_area: 1000 } },
+                color: { value: ["#ff007f", "#00ffe0", "#fffa00", "#ff00ff", "#00ff7f"] },
+                shape: { type: "circle" },
+                opacity: { value: 0.7, random: true },
+                size: { value: 4, random: { enable: true, minimumValue: 2 } },
+                move: { enable: true, speed: 1.5, random: true, out_mode: "out" },
+                links: { enable: window.innerWidth > 1200, distance: 130, opacity: 0.25, width: 1 }
+            },
+            retina_detect: true
+        });
+    </script>
+</body>
+
+</html>
